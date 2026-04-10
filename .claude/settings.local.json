@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(update-config)",
+      "Skill(update-config:*)",
+      "mcp__45289dd2-5434-4fcf-9b0a-c6363e812780__create_new_file",
+      "mcp__45289dd2-5434-4fcf-9b0a-c6363e812780__use_figma"
+    ]
+  }
+}
